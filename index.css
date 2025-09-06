@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color:white;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+input{
+    height: 150px;
+    width: 150px;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 50px;
+    text-align: center;
+    outline: none;
+    -moz-appearance: textfield; 
+}
+
+
+
+input.theLargestNumber{
+    transition: border-color 0.3s, box-shadow 0.3s, background-color 0.3s;
+    background-color:rgb(117, 208, 117);
+    box-shadow:20px 10px 20px rgba(138, 50, 50, 0.2);
+    transition: all 0.6s ease;
+    transform: translateY(-20px);
+}
+
+input:hover{
+    transform: translateZ(-10px);
+    border-color: tomato;
+}
+
+
+
+
+
